@@ -1,0 +1,93 @@
+/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --color-deep: #081d2c;
+  --color-night: #0b2232;
+  --color-card-dark: #173448;
+  --color-cream: #f3f6f2;
+  --color-brand: #153e58;
+  --font-display: "Trebuchet MS", Inter, Arial, sans-serif;
+  --font-body: Inter, "Segoe UI", Arial, sans-serif;
+}
+.border-b {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 1px;
+}
+.bg-brand {
+  background-color: var(--color-brand);
+}
+.font-body {
+  font-family: var(--font-body);
+}
+.font-display {
+  font-family: var(--font-display);
+}
+.text-cream {
+  color: var(--color-cream);
+}
+.dark\:bg-card-dark {
+  @media (prefers-color-scheme: dark) {
+    background-color: var(--color-card-dark);
+  }
+}
+.dark\:bg-deep {
+  @media (prefers-color-scheme: dark) {
+    background-color: var(--color-deep);
+  }
+}
+.dark\:bg-night {
+  @media (prefers-color-scheme: dark) {
+    background-color: var(--color-night);
+  }
+}
+.dark\:text-cream {
+  @media (prefers-color-scheme: dark) {
+    color: var(--color-cream);
+  }
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-border-style: solid;
+    }
+  }
+}
+
+/* UX220 accessible automatic dark theme: follows OS/browser preference. */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --paper:#0b2232; --white:#153448; --ink:#edf4f3; --navy:#b8d9d7; --muted:#c0d1d5; --teal:#a0d6c8; --green:#1c3f49; --line:#355461; --yellow:#ffe7a1; --lav:#293f59; --shadow:0 16px 40px rgba(0,0,0,.24); }
+  body,.page { background:#0b2232; color:#edf4f3; }
+  .site-header { background:rgba(10,30,44,.97);border-color:#355461; }
+  .logo,.nav a,.menu-toggle {color:#edf4f3;}
+  .nav a:hover,.nav a[aria-current="page"] {color:#a7e4d5;}
+  .menu-toggle {background:#173448;border-color:#577584;}
+  .studio-hero,.hero,.section,.experience,.about,.works,.contact,.studio-section {background:#0b2232 !important;color:#edf4f3;}
+  .studio-copy h1,.studio-copy h1 em,.studio-lede,.studio-kicker,.studio-bottom p,.studio-bottom span,.studio-bottom a,
+  .overline,.lead,.intro p,.section-desc,.section h2,.section h3,.studio-values,.studio-values span {color:#edf4f3;}
+  .studio-case,.feature,.project,.case-card,.fact,.card,.step,.panel,.dialog,.studio-feature,.callout,
+  [class*="feature-card"],[class*="experience-card"],[class*="project-card"] {background:#173448 !important;color:#edf4f3;border-color:#426170 !important;}
+  .studio-case p,.feature p,.project p,.case-card p,.fact small,.step p,.panel p,.dialog p,.dialog li,
+  .role p,.section p,.studio-case .label,.note {color:#d6e3e5 !important;}
+  .tag,.pill,.badge,.chip {background:#193c4c;color:#f1f8f6;border-color:#597984;}
+  .button:not(.primary),.btn:not(.btn-primary),.menu-toggle {background:#173448;color:#f3f8f7;border-color:#739da5;}
+  .button.primary,.btn-primary {background:#a7d7cb !important;color:#0b2533 !important;border-color:#a7d7cb !important;}
+  .button:hover,.btn:hover {filter:brightness(1.1);}
+  .footer,.band,.stripe,.studio-band {background:#071b29 !important;color:#edf4f3;}
+  .footer a,.band a,.studio-bottom a {color:#d5f3eb;}
+  .studio-portrait,.portrait,.photo-panel {background:#28525a;box-shadow:18px 20px 0 #1b3d46;}
+  .studio-case-number {color:#7caea6;}
+  .studio-bottom {border-color:#426170;}
+  .studio-sticker,.portrait-note {color:#153448;}
+  .tab,.tabs button,.step-button,.process-button {color:#edf4f3;border-color:#7399a0;}
+  .tab[aria-selected="true"],.tabs button[aria-selected="true"],.process-button[aria-pressed="true"] {background:#a8d8cf;color:#092536;}
+  a:focus-visible,button:focus-visible {outline:3px solid #ffdb83;outline-offset:4px;}
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after {scroll-behavior:auto !important;transition-duration:.01ms !important;animation-duration:.01ms !important;}
+}

@@ -1,0 +1,14 @@
+/* UX220: AI-generated Tailwind v4 theme for Max Corbett's portfolio.
+   Browser preference drives Tailwind's `dark:` variant by default. */
+@theme {
+  --color-deep: #081d2c;
+  --color-night: #0b2232;
+  --color-card-dark: #173448;
+  --color-cream: #f3f6f2;
+  --color-brand: #153e58;
+  --color-accent: #81b2a6;
+  --color-soft: #e3efeb;
+  --font-display: "Trebuchet MS", Inter, Arial, sans-serif;
+  --font-body: Inter, "Segoe UI", Arial, sans-serif;
+}
+@tailwind utilities;
