@@ -25,26 +25,14 @@
 .text-cream {
   color: var(--color-cream);
 }
-.dark\:bg-card-dark {
-  @media (prefers-color-scheme: dark) {
-    background-color: var(--color-card-dark);
-  }
-}
-.dark\:bg-deep {
-  @media (prefers-color-scheme: dark) {
-    background-color: var(--color-deep);
-  }
-}
-.dark\:bg-night {
-  @media (prefers-color-scheme: dark) {
-    background-color: var(--color-night);
-  }
-}
-.dark\:text-cream {
-  @media (prefers-color-scheme: dark) {
-    color: var(--color-cream);
-  }
-}
+html[data-theme="dark"] .dark\:bg-card-dark {background-color: var(--color-card-dark);}
+@media (prefers-color-scheme: dark) { html[data-theme="system"] .dark\:bg-card-dark {background-color: var(--color-card-dark);} }
+html[data-theme="dark"] .dark\:bg-deep {background-color: var(--color-deep);}
+@media (prefers-color-scheme: dark) { html[data-theme="system"] .dark\:bg-deep {background-color: var(--color-deep);} }
+html[data-theme="dark"] .dark\:bg-night {background-color: var(--color-night);}
+@media (prefers-color-scheme: dark) { html[data-theme="system"] .dark\:bg-night {background-color: var(--color-night);} }
+html[data-theme="dark"] .dark\:text-cream {color: var(--color-cream);}
+@media (prefers-color-scheme: dark) { html[data-theme="system"] .dark\:text-cream {color: var(--color-cream);} }
 @property --tw-border-style {
   syntax: "*";
   inherits: false;

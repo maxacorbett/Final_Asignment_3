@@ -35,3 +35,8 @@ The site includes a skip link, semantic nav/main landmarks, keyboard-accessible 
 ## Source file regeneration
 
 The Tailwind theme was compiled using Tailwind CSS v4.1.10. The browser uses `prefers-color-scheme` automatically (Tailwind's default dark variant). Neither Tailwind Play CDN nor a JS dark-mode toggle is necessary on GitHub Pages.
+
+
+## Theme selector
+
+The header includes a **Theme** drop-down: System, Light, Dark. System is the default and follows the visitor's browser / OS preference with CSS `prefers-color-scheme`; Light and Dark override it. Changes are saved in localStorage where permitted, but the site still works when storage is unavailable. The selector is keyboard-accessible.
