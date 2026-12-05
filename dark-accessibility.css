@@ -31,3 +31,22 @@
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after {scroll-behavior:auto !important;transition-duration:.01ms !important;animation-duration:.01ms !important;}
 }
+/* Specific studio-home fixes: prevent dark backgrounds with light-mode foregrounds. */
+@media (prefers-color-scheme: dark) {
+  .studio-textlink, .studio-textlink:hover { color:#d6f3ec; border-color:#a9ded0; }
+  .studio-values span { background:#234656; border-color:#557785; color:#eef8f5; }
+  .studio-case { background:#173448 !important; color:#f4faf7; border-color:#547482 !important; }
+  .studio-case a, .studio-case h3, .studio-case strong { color:#f4faf7; }
+  .studio-case p { color:#d7e7e8 !important; }
+  .studio-case .label, .studio-case .studio-case-label { color:#b5d9d1 !important; }
+  .studio-case-number { color:#a7d9cd !important; }
+  .studio-sticker { background:#fff0bb; color:#153448; }
+  .studio-bottom { border-color:#476675; }
+  .studio-bottom a { color:#d6f3ec; }
+  .nav a[aria-current="page"] { background:#254656; color:#eaf7f2; }
+  .card .media, .card .media.wide, .card .media.jcd { background:#214454; }
+  .card h3,.card a,.feature h3,.feature a { color:#eef7f3; }
+  .section.alt,.section.soft,.page-intro,.story-hero { background:#102b3b !important; }
+  .plain-link,.crumb a { color:#c0eadd; }
+  .contact-card,.story-panel,.story-copy,.facts,.resume-card { background:#173448; color:#eef7f3; border-color:#496c78; }
+}
